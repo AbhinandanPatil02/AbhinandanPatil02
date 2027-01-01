@@ -24,7 +24,7 @@
 
 <p>
 I'm <b>Abhinandan Anil Patil</b>, currently studying at <b>Pune Institute of Computer Technology (PICT)</b> 🎓.  
-I enjoy working with the <b>MERN stack</b>, solving <b>DSA problems in C++</b>, and exploring <b>Machine Learning</b>.  
+I enjoy working with the solving <b>DSA problems in C++</b>, and exploring <b>Machine Learning</b>.  
 I believe in learning by building things and improving step by step 🚀.
 </p>
 
