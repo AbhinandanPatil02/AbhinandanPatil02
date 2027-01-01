@@ -13,7 +13,7 @@
 
 <h1 align="center">
   <img 
-    src="https://readme-typing-svg.herokuapp.com/?font=Montserrat&weight=800&size=44&center=true&vCenter=true&width=700&height=80&color=4493F8&duration=4000&lines=Hi+There!+👋;+I'm+Abhinandan+Patil!;+MERN+Stack+Developer;+DSA+Problem+Solver;" 
+    src="https://readme-typing-svg.herokuapp.com/?font=Montserrat&weight=800&size=44&center=true&vCenter=true&width=700&height=80&color=4493F8&duration=4000&lines=Hi+There!+👋;+I'm+Abhinandan+Patil!;+Software+Developer;+DSA+Problem+Solver;" 
   />
 </h1>
 
